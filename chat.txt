@@ -1,0 +1,15 @@
+PLANEJAMENTO FINANCEIRO DO PROJETO ORION
+
+O projeto Orion tem como objetivo modernizar a
+infraestrutura de comunicação da organização.
+
+O orçamento total aprovado para o projeto é de
+R$ 125.000,00.
+
+O prazo de execução do projeto é de 120 dias.
+
+A aquisição dos equipamentos representa
+R$ 95.000,00 do orçamento total.
+
+Os demais recursos serão destinados à instalação,
+configuração e realização dos testes.

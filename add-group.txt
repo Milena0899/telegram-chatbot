@@ -1,0 +1,25 @@
+INSERT INTO telegram_groups (
+    chat_id,
+    group_name,
+    is_active,
+    data_collection_enabled
+)
+VALUES (
+    $1::BIGINT,
+    $2,
+    TRUE,
+    TRUE
+)
+ON CONFLICT (chat_id)
+DO UPDATE SET
+    group_name = EXCLUDED.group_name,
+    is_active = TRUE,
+    data_collection_enabled = TRUE
+RETURNING *;
+
+
+option:
+{{ [
+  String($('Telegram Trigger').first().json.message.chat.id),
+  $('Telegram Trigger').first().json.message.chat.title
+] }}

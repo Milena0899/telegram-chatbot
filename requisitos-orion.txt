@@ -1,0 +1,16 @@
+REQUISITOS TÉCNICOS DO PROJETO ORION
+
+A infraestrutura deverá possuir redundância
+de conectividade.
+
+O protocolo OSPF será utilizado para o
+roteamento interno.
+
+O monitoramento dos equipamentos será realizado
+pelo Zabbix.
+
+A solução deverá oferecer suporte aos protocolos
+IPv4 e IPv6.
+
+A disponibilidade mínima prevista para a
+infraestrutura é de 99,9%.
